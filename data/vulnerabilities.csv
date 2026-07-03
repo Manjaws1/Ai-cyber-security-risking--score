@@ -1,0 +1,8 @@
+CVE_ID,CVSS_Score,Description
+CVE-2021-44228,10.0,Log4Shell - Apache Log4j2 JNDI features do not protect against attacker controlled LDAP and other JNDI related endpoints.
+CVE-2021-26855,9.8,ProxyLogon - Microsoft Exchange Server Remote Code Execution Vulnerability.
+CVE-2017-0144,9.3,EternalBlue - SMBv1 server in Microsoft Windows allows remote attackers to execute arbitrary code.
+CVE-2020-1472,10.0,ZeroLogon - An elevation of privilege vulnerability exists when an attacker establishes a vulnerable Netlogon secure channel connection.
+CVE-2019-0708,9.8,BlueKeep - A remote code execution vulnerability exists in Remote Desktop Services.
+CVE-2014-0160,7.5,Heartbleed - The (1) TLS and (2) DTLS implementations in OpenSSL allow remote attackers to obtain sensitive information.
+CVE-2023-38831,7.8,WinRAR - A vulnerability allows attackers to execute arbitrary code when a user attempts to view a benign file within a ZIP archive.

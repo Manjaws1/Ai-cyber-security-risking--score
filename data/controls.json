@@ -1,0 +1,6 @@
+{
+  "antivirus_coverage_percent": 75.0,
+  "data_backup_enabled": false,
+  "incident_response_plan_exists": true,
+  "remote_work_policy_exists": false
+}

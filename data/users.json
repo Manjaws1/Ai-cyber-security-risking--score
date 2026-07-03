@@ -1,0 +1,34 @@
+[
+  {
+    "user_id": "U-001",
+    "name": "Alice Admin",
+    "role": "IT Administrator",
+    "mfa_enabled": true,
+    "password_age_days": 15,
+    "failed_phishing_test": false
+  },
+  {
+    "user_id": "U-002",
+    "name": "Bob Boss",
+    "role": "CEO",
+    "mfa_enabled": false,
+    "password_age_days": 120,
+    "failed_phishing_test": true
+  },
+  {
+    "user_id": "U-003",
+    "name": "Charlie Creative",
+    "role": "Marketing",
+    "mfa_enabled": true,
+    "password_age_days": 45,
+    "failed_phishing_test": false
+  },
+  {
+    "user_id": "U-004",
+    "name": "Dave Developer",
+    "role": "Engineering",
+    "mfa_enabled": false,
+    "password_age_days": 10,
+    "failed_phishing_test": false
+  }
+]

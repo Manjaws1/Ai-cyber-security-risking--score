@@ -1,0 +1,30 @@
+[
+  {
+    "asset_id": "SRV-01",
+    "name": "Primary Database Server",
+    "type": "server",
+    "criticality": "High",
+    "os": "Windows Server 2019"
+  },
+  {
+    "asset_id": "SRV-02",
+    "name": "Web Application Server",
+    "type": "server",
+    "criticality": "High",
+    "os": "Ubuntu 22.04"
+  },
+  {
+    "asset_id": "WKS-101",
+    "name": "CEO Laptop",
+    "type": "workstation",
+    "criticality": "Medium",
+    "os": "Windows 11"
+  },
+  {
+    "asset_id": "WKS-102",
+    "name": "Marketing Desktop",
+    "type": "workstation",
+    "criticality": "Low",
+    "os": "macOS Sonoma"
+  }
+]

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risk Assessment Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="landing-page" class="glass-container" style="text-align: center; max-width: 900px; padding: 50px;">
+        <header style="margin-bottom: 40px;">
+            <h1 style="font-size: 2.8rem; margin-bottom: 10px; text-shadow: 0 0 20px rgba(59, 130, 246, 0.5);">Enterprise AI Security Assessment</h1>
+            <p style="font-size: 1.2rem; color: var(--accent);">Automated Risk Scoring & Multi-Vector Analysis</p>
+        </header>
+        
+        <div style="margin: 40px 0; text-align: left; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+            <div class="vector-card" style="background: rgba(0,0,0,0.4);">
+                <h4 style="color: #10b981; margin-bottom: 10px;">1. Interactive Discovery</h4>
+                <p style="font-size: 0.95rem; color: var(--text-main); line-height: 1.5;">Chat with our tailored AI agent to seamlessly map your organizational IT footprint without filling out complex, static forms.</p>
+            </div>
+            <div class="vector-card" style="background: rgba(0,0,0,0.4);">
+                <h4 style="color: #3b82f6; margin-bottom: 10px;">2. Gemini 2.5 Flash Analysis</h4>
+                <p style="font-size: 0.95rem; color: var(--text-main); line-height: 1.5;">Powered by Google's latest high-speed multimodal LLMs to identify hidden control gaps against strict NIST & CIS industry standards.</p>
+            </div>
+            <div class="vector-card" style="background: rgba(0,0,0,0.4);">
+                <h4 style="color: #f59e0b; margin-bottom: 10px;">3. Executive Reporting</h4>
+                <p style="font-size: 0.95rem; color: var(--text-main); line-height: 1.5;">Generate automated, fully sanitized, and download-ready comprehensive markdown reports for stakeholders instantly.</p>
+            </div>
+        </div>
+
+        <button id="enter-app-btn" class="glow-btn" style="font-size: 1.2rem; padding: 15px 50px; margin-top: 20px;">Launch Security Assessment</button>
+    </div>
+
+    <div id="app-container" class="glass-container hidden">
+        <header>
+            <h1>Security Risk Assessment</h1>
+            <p>AI-driven Footprint Discovery & Multi-Vector Analysis</p>
+        </header>
+
+        <main>
+            <div id="setup-form" class="setup-card">
+                <h3>Tell us about your organization</h3>
+                <p>We'll tailor the assessment directly to your operational context.</p>
+                <input type="text" id="company-name" placeholder="Company Name (e.g. Acme Corp)" class="ui-input">
+                <input type="text" id="industry" placeholder="Industry (e.g. Healthcare, Finance)" class="ui-input">
+                <input type="text" id="user-role" placeholder="Your Role (e.g. IT Manager, CEO)" class="ui-input">
+                <button id="start-chat-btn" class="glow-btn" style="margin-top: 15px; width: 100%;">Begin Interactive Assessment</button>
+            </div>
+
+            <!-- Chat Interface -->
+            <div id="chat-container" class="hidden">
+                <div id="chat-history"></div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Type your answer, or paste raw footprint JSON...">
+                    <button id="send-btn" class="glow-btn">Send</button>
+                </div>
+            </div>
+            
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Agents processing data...</p>
+            </div>
+
+            <div id="results" class="hidden">
+                <div class="score-card">
+                    <h2>Overall Risk Score</h2>
+                    <div class="score-dial">
+                        <span id="final-score">--</span>
+                    </div>
+                    <h3 id="classification" class="classification"></h3>
+                </div>
+
+                <div class="evaluation-card">
+                    <h3>Detailed AI Analysis</h3>
+                    <p id="detailed-analysis"></p>
+                </div>
+
+                <div class="vectors">
+                    <div class="vector-card">
+                        <h4>Vulnerability Risk</h4>
+                        <div class="bar-container">
+                            <div id="bar-vuln" class="bar bg-red"></div>
+                        </div>
+                        <span id="score-vuln" class="vector-score"></span>
+                    </div>
+                    <div class="vector-card">
+                        <h4>Personnel Risk</h4>
+                        <div class="bar-container">
+                            <div id="bar-user" class="bar bg-yellow"></div>
+                        </div>
+                        <span id="score-user" class="vector-score"></span>
+                    </div>
+                    <div class="vector-card">
+                        <h4>Control Gaps</h4>
+                        <div class="bar-container">
+                            <div id="bar-control" class="bar bg-orange"></div>
+                        </div>
+                        <span id="score-control" class="vector-score"></span>
+                    </div>
+                </div>
+
+                <div class="recommendations">
+                    <h3>AI Recommendations</h3>
+                    <ul id="rec-list"></ul>
+                </div>
+                
+                <div style="text-align: center; margin-top: 30px;">
+                    <button onclick="resetApp()" class="glow-btn">Start Over</button>
+                    <button id="download-report-btn" class="glow-btn" style="margin-left: 10px; background: rgba(16, 185, 129, 0.2); border-color: #10b981; display: none;">Download Full Report</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
